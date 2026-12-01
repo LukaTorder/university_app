@@ -112,9 +112,3 @@ Emails in sample data are sanitized for privacy.
 Demonstrates database CRUD, LINQ filtering, and WPF data binding.
 
 Recruiters can easily run the app by following the setup instructions.
-
-##OWNERS NOTE!!!
-
-this is my first project and I understand lots of efficiency is lost, due to lack of experience,
-this project is just my way to show that I can and always will work to create something,
-many other projects are coming in the future with even more improvements.
